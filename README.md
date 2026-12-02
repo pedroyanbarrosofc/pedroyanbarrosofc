@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=180&section=header&text=Pedro%20Yan%20Barroso&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,100:2563EB&height=180&section=header&text=Pedro%20Yan%20Barros&fontSize=40&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35"/>
 
 <h3 align="center">
   Software Engineering | Software Development
